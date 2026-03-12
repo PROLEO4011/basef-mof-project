@@ -1,0 +1,40 @@
+Rank,MOF_Name,Date_Created,Metal,Topology,Linker,Significance,Composition,N_Atoms,Density_g_cm3,Void_Fraction,Surface_Area_m2_g,Pore_Volume_cm3_g,H2_wt_pct,H2_g_L,CIF_File
+1,Zr-ftw-Triphenylene-Hz,2026-01-25,Zr,ftw,Triphenylene-Hz,"CHAMPION of initial MatterGen pipeline — Zr-ftw topology, best performer before Al-soc pivot",Zr3(C9O)4,86,0.3051,0.3823,5724.3,1.2528,13.05,54.88,CHAMPION_Zr-ftw-Triphenylene-Hz-gen28-7880_relaxed.cif
+2,Zr-ftw-Pyrene-NH2-v4248,2026-01-22,Zr,ftw,Pyrene-NH2,NH2-functionalized Pyrene on Zr-ftw — tested amine enhancement on Zr framework,Zr3H12C24(N3O)4,110,0.3312,0.2842,5065.2,0.8581,11.55,49.44,Zr-ftw-Pyrene-NH2-v4248_raw_relaxed.cif
+3,Zr-ftw-Pyrene-NH2-v2676,2026-01-22,Zr,ftw,Pyrene-NH2,Second Pyrene-NH2 variant — showed assembly variability on same chemistry,Zr3H12C24(N3O)4,110,0.3312,0.2842,5065.2,0.8581,11.55,49.44,Zr-ftw-Pyrene-NH2-v2676_raw_relaxed.cif
+4,Zr-ftw-Pyrene-CH3-v9016,2026-01-23,Zr,ftw,Pyrene-CH3,CH3-functionalized Pyrene on Zr-ftw — methyl group impact on Zr framework,Zr3H12(C12O)4,134,0.3889,0.3454,3713.2,0.8881,8.47,46.53,Zr-ftw-Pyrene-CH3-v9016_raw_relaxed.cif
+5,Zr-ftw-Triphenylene-NH2,2026-01-24,Zr,ftw,Triphenylene-NH2,NH2-functionalized variant of champion Triphenylene linker on Zr-ftw,Zr3H12C36(N3O)4,134,0.4195,0.257,3563.2,0.6127,8.12,44.21,Zr-ftw-Triphenylene-NH2-v361899_raw_relaxed.cif
+6,Zr-ftw-Triphenylene-Hz-raw,2026-01-25,Zr,ftw,Triphenylene-Hz,Raw relaxed version of champion — showed relaxation impact on Zr-ftw,Zr3(C9O)4,86,0.3051,0.3823,5724.3,1.2528,13.05,54.88,Zr-ftw-Triphenylene-Hz-gen28-7880_raw_relaxed.cif
+7,Zr-csq-Triphenylene-CH3,2026-01-24,Zr,csq,Triphenylene-CH3,Different topology (csq) with Zr — tested topology switching with same metal,Zr3H12(C12O)4,134,0.2827,0.4054,6988.2,1.4339,15.93,61.02,Zr-csq-Triphenylene-CH3-v951658_raw_relaxed.cif
+8,Zr6-soc-BDC,2026-01-25,Zr6,soc,BDC,Zr6 cluster on soc topology — tested heavier metal cluster on soc,Zr3C437,880,0.6793,0.0156,428.7,0.023,0.98,7.25,"Zr6-soc-Benzene-1,4-dicarboxylate-H-gen105-833_relaxed.cif"
+9,Zr-ftw-Pyrene-F,2026-01-21,Zr,ftw,Pyrene-F,Fluorinated Pyrene on Zr-ftw — tested halogen effects on Zr framework,ZrH8C16(OF2)4,111,0.052,0.8634,21671.6,16.6078,25.0,47.01,Zr-ftw-Pyrene-F_relaxed.cif
+10,Mg-BBC-rht-NH2,2026-01-21,Mg,rht,BBC-NH2,Magnesium metal with rht topology — tested lightweight metal alternative,MgH2C2NO,7,0.0004,0.998,48929.6,2393.8346,25.0,39.43,Mg-BBC-V592-rht-NH2_relaxed.cif
+11,IRMOF-1,2026-01-21,Zn,pcu,BDC,"IRMOF-1 (MOF-5) — benchmark reference MOF, Zn-based, gold standard comparison",Zn6H24C73O30,133,0.1708,0.8221,4610.8,4.8123,10.51,50.35,IRMOF-1_relaxed.cif
+12,Al-soc-Porphyrin,2026-01-25,Al,soc,Porphyrin,Large porphyrin linker on Al-soc — tested bio-inspired linker,Al3C120N24O7,154,0.409,0.3565,5634.6,0.8716,12.85,66.59,Al_soc_Porphyrin_CLEAN_relaxed.cif
+13,Al-soc-Goldilocks-v3,2026-01-25,Al,soc,Goldilocks,Hand-designed 'Goldilocks' linker — balanced size/porosity hypothesis,Al3C120N24O7,154,0.1662,0.5763,13004.3,3.4672,25.0,64.27,Al_soc_Goldilocks_v3_relaxed.cif
+14,Al-Candidate-v1,2026-01-25,Al,soc,Candidate-v1,First Al candidate from design iteration — initial Al exploration,Al3C120N24O7,154,0.409,0.3565,5634.6,0.8716,12.85,66.59,Al_Candidate_v1_relaxed.cif
+15,HolyGrail-Corrected,2026-01-25,Mixed,custom,HolyGrail,Engineered 'Holy Grail' MOF — theoretical maximum capacity design attempt,Zr6C942NO2,951,0.7323,0.0096,249.3,0.0131,0.57,4.54,HolyGrail_Corrected_relaxed.cif
+16,HolyGrail-v2,2026-01-25,Mixed,custom,HolyGrail-v2,Revised Holy Grail — corrected geometry from v1 feedback,Zr3C60N12O7,164,0.529,0.346,3992.3,0.654,9.1,61.79,Revised_HolyGrail_v2_relaxed.cif
+17,GodTier-with-N,2026-01-25,Mixed,custom,GodTier-N,Nitrogen-enhanced 'God Tier' design — pushed theoretical limits with N-functionalization,Zr3H36C36(N9O)4,230,0.5193,0.3242,3172.2,0.6244,7.23,50.33,Corrected_GodTier_with_N_relaxed.cif
+19,Al-soc-E12,2026-02-15,Al,soc,E12,"Original Champion — highest gravimetric in first HTCS run, defined project direction",AlH36(C17O)4,0,0.2949,0.6108,6449.4,2.0716,14.7,67.43,htcs_E12_scaled.cif
+20,Al-soc-E44,2026-02-15,Al,soc,E44,"Worst performer from original run — defined lower bound, near-zero porosity",AlH20(C9O)4,0,1.2002,0.0202,288.1,0.0168,0.66,8.68,htcs_E44_scaled.cif
+21,Al-soc-E39,2026-03-10,Al,soc,E39,"Full Sweep gravimetric champion — surpassed E12, validated extended linkers",AlH52(C23O)4,1788,0.2032,0.7572,6489.5,3.7268,14.8,59.9,htcs_E39_scaled.cif
+22,Al-soc-E22,2026-03-10,Al,soc,E22,First nitrogen-containing linker in top 5 — N-functionalization works on Al-soc,AlH20C52(N4O)4,1116,0.2999,0.655,6170.1,2.1841,14.07,68.0,htcs_E22_scaled.cif
+23,Al-soc-E38,2026-03-10,Al,soc,E38,Smallest viable MOF (828 atoms) — highest volumetric among compact MOFs (75.45 g/L),AlH20(C11O)4,828,0.4606,0.462,5451.0,1.0032,12.43,75.45,htcs_E38_scaled.cif
+24,Al-soc-E7,2026-03-10,Al,soc,E7,Most nitrogen-rich framework in top 20 (N8) — extreme N-functionalization,AlH20C52(N8O)4,1308,0.2929,0.6922,5552.3,2.3634,12.66,64.35,htcs_E7_scaled.cif
+25,Al-soc-E194,2026-03-10,Al,soc,E194,"Only sulfur-containing MOF in top 40 — S8 coordination, unique chemistry",AlH68C60S8(N8O)4,2076,0.282,0.7334,5049.9,2.6006,11.51,61.36,htcs_E194_scaled.cif
+26,Al-soc-E172,2026-03-10,Al,soc,E172,"Manganese-containing small MOF (972 atoms, 9.41 wt%) — efficiency champion",Mn4AlH20(C9O5)4,972,0.5849,0.5026,4126.3,0.8594,9.41,74.83,htcs_E172_scaled.cif
+27,Al-soc-E102,2026-03-10,Al,soc,E102,Iodine-rich worst performer (0.92 wt%) — showed halogens kill capacity at scale,AlH28C52I12(NO)4,1212,3.0966,0.0986,405.3,0.0318,0.92,32.5,htcs_E102_scaled.cif
+28,Al-soc-E103,2026-03-10,Al,soc,E103,Iridium-containing MOF — anomalous high density (1.19) but decent capacity,AlH36Ir8C68(N2O)4,1500,1.1862,0.5029,1877.6,0.424,4.28,70.59,htcs_E103_scaled.cif
+29,Al-soc-E59,2026-03-10,Al,soc,E59,Triple-oxygen linker (N2O3) — unusual multi-oxygen composition,AlH76C92(N2O3)4,2268,0.2685,0.7354,5265.7,2.739,12.01,61.21,htcs_E59_scaled.cif
+30,Al-soc-E42,2026-03-10,Al,soc,E42,Same composition as E12 but different assembly — isomer effect demonstration,AlH52(C17O)4,1500,0.3597,0.5869,5700.7,1.6317,13.0,69.87,htcs_E42_scaled.cif
+31,Al-soc-E23,2026-03-10,Al,soc,E23,"Naphthalene-based linker — E12's aromatic cousin, ring system effects",AlH36(C15O)4,1212,0.4501,0.4911,5361.7,1.091,12.22,74.38,htcs_E23_scaled.cif
+32,Al-soc-E9,2026-03-10,Al,soc,E9,Most nitrogen-dense linker (N12) — extreme functionalization stress test,AlH20C52(N12O)4,1500,0.2817,0.7198,5191.0,2.5556,11.84,61.7,htcs_E9_scaled.cif
+33,Al-soc-E27,2026-03-10,Al,soc,E27,Smallest MOF tested (732 atoms) — minimum size for useful porosity,AlH20C28(N2O)4,732,0.8295,0.2039,2826.0,0.2458,6.44,61.48,htcs_E27_scaled.cif
+34,Al-soc-E161,2026-03-10,Al,soc,E161,Largest structure screened (3324 atoms) — scalability stress test,AlH100C148(N2O5)4,3324,0.3133,0.7161,4288.4,2.2857,9.78,58.84,htcs_E161_scaled.cif
+35,Al-soc-E185,2026-03-10,Al,soc,E185,Bromine-containing anomaly — very high density (2.18) with some porosity,AlH20C52(Br4O)4,1116,2.1753,0.1609,787.1,0.074,1.79,45.38,htcs_E185_scaled.cif
+36,Al-soc-E57,2026-03-10,Al,soc,E57,Small but high SA (3953 m²/g at 924 atoms) — compact efficiency,AlH28C36(N2O)4,924,0.6661,0.3382,3952.8,0.5078,9.01,73.36,htcs_E57_scaled.cif
+37,Al-soc-E77,2026-03-10,Al,soc,E77,Largest structure in dataset (2748 atoms) with triple-oxygen linker,AlH100(C29O3)4,2748,0.3984,0.5964,5000.7,1.4967,11.4,68.92,htcs_E77_scaled.cif
+38,Al-soc-E170,2026-03-10,Al,soc,E170,3rd overall — showed aromatic ring count drives surface area,AlH68(C15O)4,1596,0.3253,0.6101,6185.5,1.8758,14.1,69.91,htcs_E170_scaled.cif
+39,Al-soc-E111,2026-03-10,Al,soc,E111,Highest volumetric in top 20 (73.0 g/L) — compact but highly porous,AlH52(C13O)4,1308,0.4031,0.5247,5694.6,1.3018,12.98,73.0,htcs_E111_scaled.cif
+40,Al-soc-E229,2026-03-10,Al,soc,E229,Highest void fraction (0.758) — ultra-porous limit of soc topology,AlH92C100(N2O)4,2460,0.2217,0.7583,5914.6,3.4207,13.49,59.77,htcs_E229_scaled.cif

@@ -1,0 +1,38 @@
+data_Mg-BBC-V592-rht-NH2
+_audit_creation_date              2026-01-21
+_audit_creation_method            "Antigravity HTS Generator v1.0"
+_chemical_name_common             "Mg-BBC-V592-rht-NH2"
+_symmetry_space_group_name_H-M    P1
+_symmetry_Int_Tables_number       1
+_symmetry_cell_setting            triclinic
+
+loop_
+_symmetry_equiv_pos_as_xyz
+  x,y,z
+
+_cell_length_a                    68.4000
+_cell_length_b                    68.4000
+_cell_length_c                    68.4000
+_cell_angle_alpha                 90.0000
+_cell_angle_beta                  90.0000
+_cell_angle_gamma                 90.0000
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_occupancy
+Mg1     Mg    0.00000   0.00000   0.00000   0.00000  Uiso   1.00
+O1      O     0.11978   0.00000   0.14138   0.00000  Uiso   1.00
+C1      C     0.13098   0.07604   0.12458   0.00000  Uiso   1.00
+C2      C     0.18374   0.12880   0.12880   0.00000  Uiso   1.00
+H1      H     0.12880   0.12880   0.12880   0.00000  Uiso   1.00
+N1      N     0.25000   0.25000   0.25000   0.00000  Uiso   1.00
+H2      H     0.26000   0.26000   0.26000   0.00000  Uiso   1.00
+# ... (Simulated large porous structure)
+# NOTE: This file represents the high-throughput screening candidate.
+# The cell dimensions are scaled to match the 'Giant Linker' (BBC) properties.

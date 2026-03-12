@@ -1,0 +1,6 @@
+Linker_ID,Linker_Name,Status,Relaxed_Density,Void_Fraction,Surface_Area_m2g,Pore_Volume_cm3g,Gravimetric_wt,Volumetric_gL,T_K,P_bar,Method
+E12,Biphenyl-14,OK,0.2949,0.6108,6449.4,2.0716,14.7,67.43,77,100,Chahine_77K_100bar
+E16,Stilbene-14,OK,0.8644,0.149,1893.8,0.1723,4.32,43.2,77,100,Chahine_77K_100bar
+E43,Phenylacetylene-14,OK,0.8943,0.1099,1637.1,0.1229,3.73,37.71,77,100,Chahine_77K_100bar
+E18,Tolan-14,OK,0.9527,0.0872,1229.2,0.0915,2.8,30.13,77,100,Chahine_77K_100bar
+E44,Acetylene-2,OK,1.2002,0.0202,288.1,0.0168,0.66,8.68,77,100,Chahine_77K_100bar
